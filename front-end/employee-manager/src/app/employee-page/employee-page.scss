@@ -1,0 +1,27 @@
+.widget-26-job-delete {
+    display: flex;
+    justify-content: flex-end;
+
+    .btn-delete {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        border: 0;
+        border-radius: 6px;
+        background: transparent;
+        color: #dc3545;
+        cursor: pointer;
+
+        &:hover {
+            background: rgba(220, 53, 69, 0.1);
+        }
+
+        &:focus-visible {
+            outline: 2px solid #dc3545;
+            outline-offset: 2px;
+        }
+    }
+}
